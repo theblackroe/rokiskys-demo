@@ -1,0 +1,4 @@
+# local tooling + captures — not part of the site
+_shot.mjs
+_cdp_profile*/
+_*.png
